@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 @theme {
-    --font-sans: "Space Grotesk", sans-serif;
+    --font-sans: "Quantico", sans-serif;
 
     --shadow-brutal: 6px 6px 0 #000;
     --shadow-brutal-lg: 10px 10px 0 #000;
